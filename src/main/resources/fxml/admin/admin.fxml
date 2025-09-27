@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:id="admin_parent">
+    <!--            fx:controller="kr.co.systemh.jbank.controllers.admin.AdminController"-->
+
+    <left>
+        <fx:include source="admin_menu.fxml"/>
+    </left>
+
+    <center>
+        <fx:include source="create_client.fxml"/>
+    </center>
+
+</BorderPane>
