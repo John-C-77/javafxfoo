@@ -13,7 +13,7 @@
             stylesheets="@../../styles/client_cell.css"
             xmlns="http://javafx.com/javafx/17.0.6"
             xmlns:fx="http://javafx.com/fxml/1"
-            fx:controller="kr.co.systemh.jbank.controllers.admin.ClientCellController">
+           >
     <FontAwesomeIconView glyphName="USER" layoutX="33.0" layoutY="29.0" size="20" AnchorPane.leftAnchor="14.0"
                          AnchorPane.topAnchor="14.0"/>
     <HBox layoutX="68.0" layoutY="4.0" prefHeight="40.0" prefWidth="550.0" AnchorPane.leftAnchor="60.0"
