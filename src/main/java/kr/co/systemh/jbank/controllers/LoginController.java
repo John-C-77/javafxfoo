@@ -43,12 +43,27 @@ public class LoginController  implements Initializable {
 
         Stage stage = (Stage) this.error_lbl.getScene().getWindow();
 
-        Model.getInstance().getViewFactory().closeStage(stage);
+//        Model.getInstance().getViewFactory().closeStage(stage);
 //        Model.getInstance().getViewFactory().showClientWindow();
 
         if (Model.getInstance().getViewFactory().getAccountType() == AccountType.CLIENT) {
 
-            Model.getInstance().getViewFactory().showClientWindow();
+//            Model.getInstance().getViewFactory().showClientWindow();
+
+            // evaluate client login credentials
+            Model.getInstance().evaluateClientCred(this.payee_address_fld.getText(), this.password_fld.getText());
+
+            if (Model.getInstance().isClientLoginSuccessFlag()) {
+                Model.getInstance().getViewFactory().showClientWindow();
+
+                // close the login stage
+                Model.getInstance().getViewFactory().closeStage(stage);
+
+            }else{
+                this.payee_address_fld.setText("");
+                this.password_fld.setText("");
+                this.error_lbl.setText("no such login credentials");
+            }
 
         }else{
 
